@@ -46,7 +46,7 @@ I'm a Flutter & Dart developer with **1+ year of professional experience** shipp
 
 | Project | Description | Tech |
 |---|---|---|
-| [🅿️ ParkAvail](https://github.com/Abhijith0422/ParkAvail) | Real-time smart parking platform — reduced search time ~40% | Flutter, Google Maps SDK, Firebase, REST API |
+| [🅿️ ParkAvail](https://github.com/Abhijith0422/_ParkAvail) | Real-time smart parking platform — reduced search time ~40% | Flutter, Google Maps SDK, Firebase, REST API |
 | [🎓 Faculty Assistance System](https://github.com/Abhijith0422/FacultyAssistanceSystem) | Academic management app — reduced admin workload ~60% | Flutter, SQLite, REST API, RBAC |
 | [💰 Paisa Management](https://github.com/Abhijith0422/paisa_management) | Personal finance tracker | Flutter, Dart |
 
