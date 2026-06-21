@@ -55,7 +55,7 @@ I'm a Flutter & Dart developer with **1+ year of professional experience** shipp
 ### 📊 GitHub Stats
 
 <p align="center">
-  [![GitHub Streak](https://streak-stats.demolab.com?user=Abhijith0422&theme=tokyonight&hide_border=true&exclude_days=Sun%2CSat)](https://git.io/streak-stats)
+  <a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=Abhijith0422&theme=tokyonight&hide_border=true&exclude_days=Sun%2CSat" alt="GitHub Streak" /></a>
   &nbsp;
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Abhijith0422&theme=tokyonight" height="150"/>
 </p>
