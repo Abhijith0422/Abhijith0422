@@ -15,7 +15,7 @@ I'm a Flutter & Dart developer with **1+ year of professional experience** shipp
 
 - 🏆 **2nd Runner-Up** — Build for Thrissur Hackathon (40+ teams)
 - 🥈 **1st Runner-Up** — Startup Hackathon at CEC (GDG on Campus)
-- ☁️ **Google Cloud Silver League** — 12 skill badges earned
+- ☁️ **Google Cloud Gold League** — 34 skill badges earned
 - 🎓 B.Tech CSE @ APJ Abdul Kalam Technological University · CGPA: **8.68/10**
 
 ---
