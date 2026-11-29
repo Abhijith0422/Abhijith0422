@@ -33,7 +33,7 @@ My interests extend beyond application development into native Android engineeri
 
 - 💼 Application Developer at **Coxdo Solutions**
 - 🎓 B.Tech CSE @ APJ Abdul Kalam Technological University
-- 📚 CGPA: **8.68/10**
+- 📚 CGPA: **8.41/10**
 - 🔭 Currently building **GallerySync**, a Telegram-powered Android media backup solution.
 - 🌱 Exploring software architecture, scalable systems, and native Android development.
 - 📍 Kerala, India
