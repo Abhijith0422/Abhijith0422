@@ -41,7 +41,7 @@ My interests extend beyond application development into software architecture, n
 
 - 💼 Application Developer at **Coxdo Solutions**
 - 🎓 B.Tech CSE @ APJ Abdul Kalam Technological University
-- 📚 CGPA: **8.68/10**
+- 📚 CGPA: **8.41/10**
 - 💡 IEDC Student Lead — College of Engineering Kallooppara
 - 🌟 Building **GallerySync** — an open-source Android media backup solution.
 - 🚀 Developing **PreshMe** — a private startup initiative in the collaboration space.
