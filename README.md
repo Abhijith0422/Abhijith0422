@@ -58,7 +58,7 @@ My interests extend beyond application development into software architecture, n
 | 🥈 Startup Hackathon at CEC | **1st Runner-Up** — GDG on Campus |
 | ☁️ Google Cloud Gold League | **34 skill badges** earned |
 | 💡 Innovation & Entrepreneurship Development Centre | **IEDC Student Lead** — CEK |
-| 🎓 Academic Performance | **8.68/10 CGPA** |
+
 
 ---
 
