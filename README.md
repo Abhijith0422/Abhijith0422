@@ -39,7 +39,6 @@ Currently working at **Coxdo Solutions**, where I've developed 2 live mobile app
 
 My interests extend beyond application development into software architecture, native Android engineering, reliable data synchronization, cloud integrations, open-source development, and entrepreneurship.
 
-- 💼 Application Developer at **Coxdo Solutions**
 - 🎓 B.Tech CSE @ APJ Abdul Kalam Technological University
 - 📚 CGPA: **8.41/10**
 - 💡 IEDC Student Lead — College of Engineering Kallooppara
