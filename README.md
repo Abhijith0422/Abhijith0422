@@ -218,13 +218,6 @@ A skill-first peer discovery and collaboration platform designed to help student
   <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Abhijith0422&theme=tokyonight" alt="GitHub Contribution Activity"/>
 </p>
 
----
-
-### 📈 Contribution Activity
-
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Abhijith0422&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Graph"/>
-</p>
 
 ---
 
